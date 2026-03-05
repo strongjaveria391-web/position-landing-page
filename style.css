@@ -1,0 +1,66 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+
+
+.parent{
+    width: 100%;
+    height: 100vh;
+    background-color: blueviolet;
+}
+
+
+.parent2{
+    width: 100%;
+    height: 100vh;
+    background-color: rgb(46,184,219);
+    position:relative;
+    text-align: center;
+
+}
+
+.para{
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.child{
+    width: 400px;
+    height: 300px;
+    background-color: white;
+    position:absolute;
+    top:25px;
+}
+
+.main-nav{
+    display: flex;
+    background-color: black;
+    color: aliceblue;
+    padding: 40px;
+    vertical-align: middle;
+    justify-content: space-between;
+}
+
+.logo{
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.nav-links{
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links a{
+    text-decoration: none;
+    color: white;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover{
+    color: #00bcd4;
+}
